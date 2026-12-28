@@ -1,0 +1,4 @@
+info@example.com
+support@example.com
+hr@example.com
+business@example.com

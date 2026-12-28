@@ -1,0 +1,13 @@
+Welcome to our company.
+
+For general enquiries contact info@example.com
+For technical support contact support@example.com
+For job opportunities contact hr@example.com
+For business enquiries contact business@example.com
+Contact: info@example.com
+Support: support@example.com
+Contact again: info@example.com
+Invalid email: abc@xyz
+HR department: hr@example.com
+
+Thank you for visiting.
